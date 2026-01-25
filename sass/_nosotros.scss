@@ -1,0 +1,15 @@
+@use "variables" as v;
+
+.nosotros {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+
+    .img-nosotros {
+    height: 80vh;
+    width: auto;
+
+}
+
+}

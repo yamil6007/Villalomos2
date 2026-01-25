@@ -1,0 +1,34 @@
+@use "variables" as v;
+
+.footer {
+    height: 10vh;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-items: center;
+
+ .ulfooter {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    gap: 50px;
+
+}
+ 
+    .imgfooter{
+        height: 8vh;
+    }
+
+    .wa {
+    position: fixed;
+    right: 50px;
+    bottom: 50px;
+}
+@include v.tablet{
+    height: auto;
+}
+
+@include v.mobile{
+    height: auto;
+}
+}

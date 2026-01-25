@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+$darkgreen: #006400;
+$red: #FF0000;
+$orbitron: Orbitron;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: $orbitron;
+}
+
+
+// Mixin Responsive Tablet
+
+@mixin tablet{
+    @media (min-width: 451px) and (max-width: 800px){
+        @content; 
+    }
+}
+
+
+@mixin mobile{
+    @media (min-width: 431px) and (max-width: 800px){
+        @content; 
+    }
+}
+

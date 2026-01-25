@@ -1,0 +1,47 @@
+@use "variables" as v;
+
+.menu {
+    display: flex;
+    flex-flow: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25vh;
+
+    .section {
+    display: flex;
+    flex-flow: row wrap;
+    padding: 25px;
+    text-align: center;
+    gap: 25vh
+}
+
+
+   img{
+    height: 20vh;
+    width: auto;
+    transition: all 2s ease-in-out;
+}
+img:hover{
+    scale: 1.5;
+}
+
+@include v.tablet{
+    height: auto;
+}
+
+@include v.mobile{
+    height: auto;
+}
+
+@keyframes scale {
+    0% {
+        scale: 1;
+    }
+
+    100%{
+        scale: 2;
+    }
+    
+}
+
+}

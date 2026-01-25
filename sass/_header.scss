@@ -1,0 +1,68 @@
+@use "variables" as v;
+
+.header {
+
+    position: sticky;
+    top: 0px;
+    height: 14vh;
+    background-color: v.$darkgreen;
+    padding: 3vh;
+
+
+    .h1 {
+        color: v.$red;
+
+    }
+
+    .collapse .navbar-collapse {
+        display: flex;
+        flex-direction: column column-reverse;
+    }
+
+
+
+    // .menunav {
+    //     display: flex;
+    //     justify-content: space-around;
+    //     width: 25vw;
+    //     list-style: none;
+
+    // }
+    .nav-link {
+        color: v.$red;
+    }
+
+    .nav-link:hover {
+        color: v.$red;
+        animation: scale 2s forwards;
+
+    }
+
+    .logovilla {
+        height: 8vh;
+        width: auto;
+
+    }
+
+    // .collapse .navbar-collapse {
+    //     display: flex;
+    //     flex-direction: column;
+    // }
+    @include v.tablet {
+        height: auto;
+    }
+
+    @include v.mobile {
+        height: auto;
+    }
+}
+
+@keyframes scale {
+    0% {
+        scale: 1;
+    }
+
+    100% {
+        scale: 2;
+    }
+}

@@ -7,6 +7,8 @@
     <title>Villa Lomos | Menu</title>
 
     <link rel="shortcut icon" href="../assets/logo/logo villa.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="../styles/style.css">
 </head>
 
@@ -14,9 +16,36 @@
 
     <header class="header">
 
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="./menu.html">
+                    <img src="../assets/logo/logo villa.png" alt="logo villa" class="logovilla">
+                </a>
+
+                <h1 class="h1">Villa Lomos</h1>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse">
+                    <div class="navbar-nav">
+                        <li><a class="nav-link" aria-current="page" href="../index.html">Inicio</a></li>
+                        <li><a class="nav-link" href="../pages/bebidas.html">Bebidas</a></li>
+                        <li><a class="nav-link" href="#">Menu</a></li>
+                        <li><a class="nav-link" href="../pages/nosotros.html">Nosotros</a></li>
+                        <li><a class="nav-link" href="../pages/contactos.html">Contactos</a></li>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- <header class="header">
+
         <img src="../assets/logo/logo villa.png" alt="" class="logovilla">
 
-        <h1>Villa Lomos</h1>
+        <h1 class="h1">Villa Lomos</h1>
 
 
         <nav>
@@ -29,120 +58,125 @@
                 <li> <a href="./contactos.html">Contactos</a></li>
             </ul>
         </nav>
-    </header>
+    </header> -->
 
-    <main>
-
-
-        <h2>Especialidades de la Casa</h2>
-
-        <div class="menu">
-            <section class="section">
+        <main>
 
 
-                <div class="menu-div a">
-                    <h3>Lomo a la Parrilla $10000</h3>
+            <h2>Especialidades de la Casa</h2>
 
-                    <img src="../assets/img/imagen lomo.jpg" alt="" class="img-menu">
-
-                    <h6>
-                        <p>Lomo veteado 150 gr/ pan parmesano / queso /
-                            jamon/ huevo</p>
-                    </h6>
-                </div>
+            <div class="menu">
+                <section class="section">
 
 
-                <div class="menu-div b">
-                    <h3>Hamburguesa Completa $8000</h3>
-                    <img src="../assets/img/burger img.jpg" alt="" class="img-menu">
+                    <div class="menu-div a">
+                        <h3>Lomo a la Parrilla $10000</h3>
+
+                        <img src="../assets/img/imagen lomo.jpg" alt="" class="img-menu">
+
+                        <h6>
+                            <p>Lomo veteado 150 gr/ pan parmesano / queso /
+                                jamon/ huevo</p>
+                        </h6>
+                    </div>
 
 
-                    <h6>
-                        <p>doble medallon de carne / cheedar / lechuga / tomate</p>
-                    </h6>
-                </div>
+                    <div class="menu-div b">
+                        <h3>Hamburguesa Completa $8000</h3>
+                        <img src="../assets/img/burger img.jpg" alt="" class="img-menu">
 
 
-                <div class="menu-div c">
-                    <h3>Pancho doble $3000</h3>
-                    <img src="../assets/img/pancho imagen.jpg" alt="" class="img-menu">
-
-                    <h6>
-                        <p>Salchicha alemana / salsas / condimentos a eleccion</p>
-                    </h6>
-                </div>
+                        <h6>
+                            <p>doble medallon de carne / cheedar / lechuga / tomate</p>
+                        </h6>
+                    </div>
 
 
-                <div class="menu-div d">
-                    <h3>Pizza Muzzarella $5000</h3>
-                    <img src="../assets/img/pizza img.jpg" alt="" class="img-menu">
+                    <div class="menu-div c">
+                        <h3>Pancho doble $3000</h3>
+                        <img src="../assets/img/pancho imagen.jpg" alt="" class="img-menu">
 
-                    <h6>
-                        <p>masa a la piedra / salsa casera / mozzarella</p>
-                    </h6>
-                </div>
-
-
-                <div class="menu-div e">
-                    <h3>Milanesa Napolitana con Puré $7500</h3>
-                    <img src="../assets/img/img-milanesa.avif" alt="" class="img-menu">
-                    <h6>carne de ternera / salsa casera / mozzarella / puré de papa</h6>
-                </div>
+                        <h6>
+                            <p>Salchicha alemana / salsas / condimentos a eleccion</p>
+                        </h6>
+                    </div>
 
 
-                <div class="menu-div f">
-                    <h3>Ñoquis de Papa $5000</h3>
-                    <img src="../assets/img/imgGNOCCHIS.webp" alt="" class="img-menu">
-                    <h6>Ñoquis de papa / salsa a eleccion</h6>
-                </div>
+                    <div class="menu-div d">
+                        <h3>Pizza Muzzarella $5000</h3>
+                        <img src="../assets/img/pizza img.jpg" alt="" class="img-menu">
+
+                        <h6>
+                            <p>masa a la piedra / salsa casera / mozzarella</p>
+                        </h6>
+                    </div>
 
 
-                <div class="menu-div g">
-                    <h3>Sorrentinos $7000</h3>
-                    <img src="../assets/img/img-sorrentinos.jpg" alt="" class="img-menu">
-                    <h6>sorrentinos de jamon y queso/ salsa a eleccion</h6>
-                </div>
-
-                <div class="menu-div h">
-                    <h3>Ravioles $6000</h3>
-                    <img src="../assets/img/img-ravioles.jpg" alt="" class="img-menu">
-                    <h6>ravioles de verduras / salsa a eleccion</h6>
-                </div>
-
-                <div class="menu-div i">
-                    <h3>Papas Fritas $4500</h3>
-                    <img src="../assets/img/img-papasfritaw.webp" alt="" class="img-menu">
-                    <h6>papas fritas</h6>
-                </div>
-            </section>
-        </div>
-    </main>
-
-    <footer class="footer">
-        <nav>
-            <ul class="ulfooter">
-                <li><a href="https://www.instagram.com/villalomosbodegon/" target="_blank">
-                        <img src="../assets/img/icono instagram.avif" alt="Logo de instagram" class="imgfooter insta">
-                    </a></li>
-
-                <li><a href="https://www.tiktok.com/@villa.lomos" target="_blank">
-                        <img src="../assets/img/tik tok logo.png" alt="Logo de Tik Tok" class="imgfooter tiktok"></a>
-                </li>
-
-                <li><a href="https://web.whatsapp.com/" target="_blank">
-                        <img src="../assets/img/img icono wsp.avif" alt="logo de whatsapp" class="imgfooter wa">
-                    </a></li>
-
-            </ul>
-
-        </nav>
+                    <div class="menu-div e">
+                        <h3>Milanesa Napolitana con Puré $7500</h3>
+                        <img src="../assets/img/img-milanesa.avif" alt="" class="img-menu">
+                        <h6>carne de ternera / salsa casera / mozzarella / puré de papa</h6>
+                    </div>
 
 
+                    <div class="menu-div f">
+                        <h3>Ñoquis de Papa $5000</h3>
+                        <img src="../assets/img/imgGNOCCHIS.webp" alt="" class="img-menu">
+                        <h6>Ñoquis de papa / salsa a eleccion</h6>
+                    </div>
+
+
+                    <div class="menu-div g">
+                        <h3>Sorrentinos $7000</h3>
+                        <img src="../assets/img/img-sorrentinos.jpg" alt="" class="img-menu">
+                        <h6>sorrentinos de jamon y queso/ salsa a eleccion</h6>
+                    </div>
+
+                    <div class="menu-div h">
+                        <h3>Ravioles $6000</h3>
+                        <img src="../assets/img/img-ravioles.jpg" alt="" class="img-menu">
+                        <h6>ravioles de verduras / salsa a eleccion</h6>
+                    </div>
+
+                    <div class="menu-div i">
+                        <h3>Papas Fritas $4500</h3>
+                        <img src="../assets/img/img-papasfritaw.webp" alt="" class="img-menu">
+                        <h6>papas fritas</h6>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <nav>
+                <ul class="ulfooter">
+                    <li><a href="https://www.instagram.com/villalomosbodegon/" target="_blank">
+                            <img src="../assets/img/icono instagram.avif" alt="Logo de instagram"
+                                class="imgfooter insta">
+                        </a></li>
+
+                    <li><a href="https://www.tiktok.com/@villa.lomos" target="_blank">
+                            <img src="../assets/img/tik tok logo.png" alt="Logo de Tik Tok"
+                                class="imgfooter tiktok"></a>
+                    </li>
+
+                    <li><a href="https://web.whatsapp.com/" target="_blank">
+                            <img src="../assets/img/img icono wsp.avif" alt="logo de whatsapp" class="imgfooter wa">
+                        </a></li>
+
+                </ul>
+
+            </nav>
 
 
 
-        <h5>Pagina creada por Yamil Jaleff</h5>
-    </footer>
+
+
+            <h5>Pagina creada por Yamil Jaleff</h5>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
 
 
 
